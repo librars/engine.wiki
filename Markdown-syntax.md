@@ -149,6 +149,30 @@ $$
 
 **Note:** Needs to be in its own paragraph. Also, this extends until triple newline or another environment starts.
 
+## Text references and labels
+A label is created with: `:[label-name]`, and used with: `@[label-name]`. Example:
+
+```
+## Subtitle
+:[sec-1]
+This is a section.
+
+## Another section
+As references in section @[sec-1], something.
+```
+
+Note that `@[label]` can be used to reference an environment:
+
+```
+~[theorem "thm-res"](Residue Theorem)
+The line integral  on a closed curve of a complex function $f(z)$ is equal to:
+
+
+As explained by theorem @[thm-res], this is cool.
+```
+
+And used with
+
 ---
 
 ## Example document
