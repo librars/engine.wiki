@@ -1,4 +1,66 @@
+# Markdown syntax
 This document describes the modified Markdown syntax supported by the engine.
+
+## Headings and text
+As in plain Markdown, headings use the `#` syntax:
+
+```
+# Main heading
+Text goes here.
+
+## Subtitle
+Some more text here.
+```
+
+## Links
+Links are supported with the following syntax only:
+
+```
+Follow [this link](https://mylink.net) and see you.
+```
+
+## Quote
+Quotation is performed via the `>` operator:
+
+```
+> This is a quote
+> which can span on more lines
+```
+
+## Lists
+As in plain Markdown:
+
+```
+- Item A
+- Item B
+- Item C
+```
+
+```
+1. Item 1
+2. Item 2
+3. Item 3
+```
+
+Automatic counting:
+
+```
++ Item 1
++ Item 2
++ Item 3
+```
+
+Mixing also possible:
+
+```
+- Bullet 1
+- Bullet 2
+    1. Item 1
+    2. Item 2
+- Bullet 3
+    + Item 11
+    + Item 12
+```
 
 ---
 
