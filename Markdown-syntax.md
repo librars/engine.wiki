@@ -19,6 +19,21 @@ Links are supported with the following syntax only:
 Follow [this link](https://mylink.net) and see you.
 ```
 
+Optionally, a title can be specified:
+
+```
+Follow [this link](https://mylink.net "Just click me") and see you.
+```
+
+## Media to display
+Images, video and media to display:
+
+```
+![Alt text](https://mymedia.net)
+```
+
+**Note:** Needs to be in its own paragraph.
+
 ## Quote
 Quotation is performed via the `>` operator:
 
