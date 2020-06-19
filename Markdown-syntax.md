@@ -128,6 +128,27 @@ To create a footnote, use symbol: `^`:
 This is a strange term^[A better description is provided].
 ```
 
+## Extra environments
+Theorems, definitions, propositions, corollaries, lemmas can be defined as follows:
+
+```
+~[theorem "optional-label"](Title)
+Body of the theorem.
+```
+
+Example:
+
+```
+~[theorem "thm-res"](Residue Theorem)
+The line integral  on a closed curve of a complex function $f(z)$ is equal to:
+
+$$
+\oint_\Omega f(z)dz = 2\pi i \sum_k \text{Res}[f, z_k]
+$$
+```
+
+**Note:** Needs to be in its own paragraph. Also, this extends until triple newline or another environment starts.
+
 ---
 
 ## Example document
