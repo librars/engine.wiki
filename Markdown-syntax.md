@@ -171,23 +171,5 @@ The line integral  on a closed curve of a complex function $f(z)$ is equal to:
 As explained by theorem @[thm-res], this is cool.
 ```
 
-And used with
-
----
-
-## Example document
-Following is an example:
-
-```md
-# Title of the document
-Headings are basically the same.
-
-#{theorem} Fundamental theorem of Algebra
-:[thm-alg]
-A polynomial with degree $n$ has as many roots.
-
-
-As shown in theorem @[thm-alg], this is a cool result.
-3 newlines are at least needed to end an environment or the
-beginning of another environment will mark its end.
-```
+## Text variables
+To help avoid repetitions, text variables can be defined using: `:[variable-name](Value)`, and used by employing the syntax for references: `@[variable-name]`.
