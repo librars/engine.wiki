@@ -62,6 +62,20 @@ Mixing also possible:
     + Item 12
 ```
 
+## Code blocks
+Using triple back-tick:
+
+    ```
+    This is a code block.
+    ```
+
+To do inline, using single:
+
+    `This is inline`
+
+## Inline formatting
+Italic is achieved like: `*Italic*` or `_Italic_`. Bold can be set using: `**Bold**` or `__Bold__`.
+
 ---
 
 ## Example document
