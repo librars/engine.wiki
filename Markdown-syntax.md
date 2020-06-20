@@ -173,3 +173,12 @@ As explained by theorem @[thm-res], this is cool.
 
 ## Text variables
 To help avoid repetitions, text variables can be defined using: `:[variable-name](Value)`, and used by employing the syntax for references: `@[variable-name]`.
+
+## Inclusion directives
+All directives start with symbol `%`. To include another file:
+
+```
+%include "path/to/file"
+```
+
+With or without extension.
