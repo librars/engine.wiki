@@ -132,14 +132,18 @@ This is a strange term^[A better description is provided].
 Theorems, definitions, propositions, corollaries, lemmas can be defined as follows:
 
 ```
-~[theorem "optional-label"](Title)
+theorem Title
+===
+
 Body of the theorem.
 ```
 
 Example:
 
 ```
-~[theorem "thm-res"](Residue Theorem)
+theorem Residue Theorem
+=======================
+:[thm-res]
 The line integral  on a closed curve of a complex function $f(z)$ is equal to:
 
 $$
